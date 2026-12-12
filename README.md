@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:2C5364,100:00D9FF&height=200&section=header&text=Youssef%20Gharbaoui&fontSize=48&fontColor=ffffff&fontAlignY=35&desc=Data%20Analysis%20%26%20AI%20Student&descAlignY=55" alt="Youssef Gharbaoui header"/>
+  <img src="./header.svg" alt="Youssef Gharbaoui, Data Analysis and AI Student" width="100%"/>
 </p>
 
 <p align="center">
