@@ -78,24 +78,24 @@ Hardware and software troubleshooting, client communication, working under press
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=YOUR_USERNAME&theme=tokyonight" alt="Profile summary"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=YoussefGharbaoui&theme=tokyonight" alt="Profile summary"/>
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=YOUR_USERNAME&theme=tokyonight" alt="Repositories per language"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=YoussefGharbaoui&theme=tokyonight" alt="Repositories per language"/>
   <img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-snake-dark.svg" alt="Snake eating my contributions"/>
+  <img src="https://raw.githubusercontent.com/YoussefGharbaoui/YoussefGharbaoui/output/github-snake-dark.svg" alt="Snake eating my contributions"/>
 </p>
 
 ---
 
 ## 🤝 Let's Connect
 
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YOUR_USERNAME)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YoussefGharbaoui)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YoussefGharbaoui)
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,100:0F2027&height=100&section=footer" alt="Footer"/>
